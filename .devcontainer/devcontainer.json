@@ -14,7 +14,7 @@
   ],
   "onCreateCommand": "sudo chmod 666 /var/run/docker.sock",
   "updateContentCommand": {
-    "setOwnership": "sudo chown -R dev:dev ${containerWorkspaceFolder} /ursim-polyscopex-0.15.88 /sdk-polyscopex-6.2.44"
+    "setOwnership": "sudo chown -R node:node ${containerWorkspaceFolder} /ursim-polyscopex-0.15.88 /sdk-polyscopex-6.2.44"
   },
   "postCreateCommand": {
     "prepareUrsim": "sudo rm -f run-simulator && ln -s /ursim-polyscopex-0.15.88/run-simulator ${containerWorkspaceFolder}",
